@@ -1,4 +1,3 @@
-"""Confidence-weighted patch IoU grouped by ordered semantic index."""
 import numpy as np
 
 from .coordinate_transform import transform_boxes_to_clip
