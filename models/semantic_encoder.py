@@ -1,4 +1,3 @@
-"""Frozen text features phi(c) prior to the learned projection."""
 from collections.abc import Callable, Sequence
 import torch
 from torch import Tensor, nn
