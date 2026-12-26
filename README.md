@@ -48,29 +48,27 @@ export YOLO_PYTHON="$PWD/.venv-yolo/bin/python"
 # 2. Repository Structure 📁
 ```text
 Task-Driven Visual Token Pruning for Image Reasoning/
-├── run_inference.py                 # Single-image inference CLI
-├── scripts/
-│   └── m66_yolo_worker.py            # YOLO-World-L worker
-├── src/
-│   ├── inference.py                 # Cue-to-answer inference pipeline
-│   ├── grounding/
-│   │   ├── cache.py                 # Detection cache utilities
-│   │   ├── coordinate_transform.py  # Box alignment with CLIP preprocessing
-│   │   ├── cue_extractor.py         # Query-aware semantic cues
-│   │   ├── detection_schema.py      # Detection result validation
-│   │   ├── patch_grid.py            # CLIP patch grid
-│   │   ├── patch_iou.py             # Patch-level spatial grounding prior
-│   │   └── yolo_world_detector.py   # YOLO-World-L detector adapter
-│   ├── models/
-│   │   ├── importance_predictor_v2.py  # Visual token importance scoring
-│   │   ├── llava_model.py              # LLaVA and CLIP loading
-│   │   └── semantic_encoder.py        # Cue text embeddings
-│   └── pruning/
-│       └── topk.py                   # Global Top-K token selection
+├── data_processing/                 # Cue extraction and patch grounding
+│   ├── cache.py
+│   ├── coordinate_transform.py
+│   ├── cue_extractor.py
+│   ├── detection_schema.py
+│   ├── patch_grid.py
+│   ├── patch_iou.py
+│   └── yolo_world_detector.py
+├── models/                          # Predictor, LLaVA/CLIP, and semantic encoder
+│   ├── importance_predictor_v2.py
+│   ├── llava_model.py
+│   └── semantic_encoder.py
+├── pipeline/                        # Single-image inference and selection
+│   ├── inference.py
+│   ├── m66_yolo_worker.py
+│   ├── run_inference.py
+│   └── topk.py
 ├── .gitignore
-├── requirements.txt                 # Main inference environment
-├── requirements-yolo.txt            # YOLO worker environment
-└── README.md                        # Setup, weight layout, and inference example
+├── requirements.txt
+├── requirements-yolo.txt
+└── README.md
 ```
 
 # 3. Datasets 📦
