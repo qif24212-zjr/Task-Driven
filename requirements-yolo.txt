@@ -1,4 +1,4 @@
-# Install CUDA PyTorch and full MMCV 2.0.0 separately. See README.
+ Install CUDA PyTorch and full MMCV 2.0.0 separately. See README.
 numpy==1.26.4
 opencv-python==4.9.0.80
 transformers==4.36.2
