@@ -1,4 +1,3 @@
-"""Local FP16 LLaVA-1.5 inference with its original CLIP vision tower."""
 from functools import lru_cache
 from pathlib import Path
 import sys
