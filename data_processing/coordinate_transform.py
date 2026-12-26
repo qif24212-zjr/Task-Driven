@@ -1,4 +1,3 @@
-"""Trace the LLaVA pad/resize/crop path and map continuous xyxy box edges."""
 from unittest.mock import patch
 
 import numpy as np
