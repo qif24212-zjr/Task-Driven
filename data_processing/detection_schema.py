@@ -1,4 +1,3 @@
-"""JSON interface for original-image pixel boxes."""
 import math
 from typing import TypedDict
 
