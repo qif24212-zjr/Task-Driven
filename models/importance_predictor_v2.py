@@ -1,4 +1,3 @@
-"""Query-conditioned patch scoring for M6.6."""
 import torch
 from torch import nn
 from torch.nn import functional as F
