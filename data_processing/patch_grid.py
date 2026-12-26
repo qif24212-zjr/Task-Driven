@@ -1,4 +1,3 @@
-"""CLIP patch boxes in row-major order, with no CLS token."""
 import numpy as np
 
 
