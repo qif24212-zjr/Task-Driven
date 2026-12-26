@@ -1,4 +1,3 @@
-# Local research artifacts
 datasets/
 data/
 model_cache/
@@ -36,7 +35,6 @@ dist/
 *.egg-info/
 .DS_Store
 
-# Local credentials and settings
 .env
 .env.*
 !.env.example
