@@ -1,4 +1,3 @@
-"""Eq. (4)/(6): backend-injected query decomposition and grounding prompts."""
 from collections.abc import Callable, Sequence
 from dataclasses import dataclass
 
