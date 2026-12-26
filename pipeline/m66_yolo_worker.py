@@ -1,4 +1,3 @@
-"""Persistent local YOLO worker for measured batch-one online inference."""
 from contextlib import redirect_stdout
 import json
 import sys
