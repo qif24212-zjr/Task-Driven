@@ -1,4 +1,3 @@
-"""Standard-library JSON cache shared by the two Conda environments."""
 import json
 import os
 from pathlib import Path
