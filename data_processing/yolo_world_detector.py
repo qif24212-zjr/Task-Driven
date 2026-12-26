@@ -1,4 +1,3 @@
-"""Official YOLO-World V2-L inference in the isolated yolo_world environment."""
 from functools import lru_cache
 import math
 from pathlib import Path
